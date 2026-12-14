@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" fill="#47131C"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#E2B95F" stroke-width="1.5" rx="4"/>
+  <text x="200" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="2.5" fill="#FCE9B4">BACK COVER • പിൻ കവർ</text>
+  <line x1="60" y1="80" x2="340" y2="80" stroke="#E2B95F" stroke-opacity="0.4"/>
+  <text x="200" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#FFFDF8" font-weight="bold">ഉസൂലുൽ ഫിഖ്ഹ് പ്രവേശിക</text>
+  <text x="48" y="168" font-family="sans-serif" font-size="12.5" fill="#F2E2E4">ഇസ്ലാമിക കർമ്മശാസ്ത്ര തത്വങ്ങൾ</text>
+  <text x="48" y="190" font-family="sans-serif" font-size="12.5" fill="#F2E2E4">പാരമ്പര്യ ദർസ് ശൈലിയിൽ ലളിതമായി</text>
+  <text x="48" y="212" font-family="sans-serif" font-size="12.5" fill="#F2E2E4">പഠിപ്പിക്കുന്ന ആധികാരിക പാഠപുസ്തകം.</text>
+  <text x="48" y="255" font-family="sans-serif" font-size="12" fill="#E2B95F">• 276 Pages | Hardcover Print Only</text>
+  <text x="48" y="277" font-family="sans-serif" font-size="12" fill="#E2B95F">• PDF Edition Not Available</text>
+  <rect x="48" y="340" width="304" height="86" rx="6" fill="#5D1B26" stroke="#E2B95F" stroke-opacity="0.5"/>
+  <text x="200" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FCE9B4" font-weight="bold">Sayyid Hasani Academy</text>
+  <text x="200" y="388" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#FFFDF8">Darul Uloom, Oachira</text>
+  <text x="200" y="409" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#E2B95F">WhatsApp Order: 7736723639</text>
+  <rect x="242" y="458" width="110" height="54" rx="4" fill="#FFFDF8"/>
+  <g fill="#1E2421">
+    <rect x="252" y="466" width="4" height="30"/><rect x="260" y="466" width="2" height="30"/><rect x="265" y="466" width="5" height="30"/>
+    <rect x="273" y="466" width="3" height="30"/><rect x="280" y="466" width="2" height="30"/><rect x="286" y="466" width="5" height="30"/>
+    <rect x="294" y="466" width="2" height="30"/><rect x="300" y="466" width="4" height="30"/><rect x="308" y="466" width="3" height="30"/>
+    <rect x="315" y="466" width="5" height="30"/><rect x="324" y="466" width="2" height="30"/><rect x="330" y="466" width="4" height="30"/>
+  </g>
+  <text x="297" y="507" text-anchor="middle" font-family="monospace" font-size="9" fill="#1E2421">SHA-BOOK-002</text>
+  <text x="48" y="492" font-family="sans-serif" font-size="16" fill="#FCE9B4" font-weight="bold">MRP ₹320</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" fill="#182C49"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#D9B45A" stroke-width="2" rx="4"/>
+  <rect x="28" y="28" width="344" height="504" fill="none" stroke="#D9B45A" stroke-width="0.7" stroke-opacity="0.6"/>
+  <polygon points="200,72 242,114 200,156 158,114" fill="#233F66" stroke="#D9B45A" stroke-width="1.5"/>
+  <text x="200" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#F6DF9A" font-weight="bold">NEW</text>
+  <text x="200" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="2.8" fill="#D9B45A">UPCOMING RELEASE</text>
+  <text x="200" y="246" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#FAF7F2" font-weight="bold">ഓച്ചിറയുടെ ആത്മീയ</text>
+  <text x="200" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#F6DF9A" font-weight="bold">പൈതൃകവും ദാറുൽ ഉലൂമും</text>
+  <line x1="115" y1="305" x2="285" y2="305" stroke="#D9B45A" stroke-width="1"/>
+  <text x="200" y="335" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#CBD7E6">Spiritual Heritage of Oachira</text>
+  <text x="200" y="356" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#CBD7E6">&amp; Darul Uloom</text>
+  <rect x="135" y="405" width="130" height="26" rx="13" fill="#233F66" stroke="#D9B45A" stroke-width="1"/>
+  <text x="200" y="422" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#F6DF9A" font-weight="bold">FRONT COVER</text>
+  <text x="200" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FAF7F2" font-weight="bold">SAYYID HASANI ACADEMY</text>
+  <text x="200" y="498" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#D9B45A">Darul Uloom, Oachira</text>
+</svg>

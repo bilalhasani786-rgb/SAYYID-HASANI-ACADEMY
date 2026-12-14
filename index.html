@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Sayyid Hasani Academy — Darul Uloom, Oachira | Books &amp; Publications</title>
+  <meta name="description" content="Official book catalog of Sayyid Hasani Academy, Darul Uloom, Oachira. Browse categories, front & back covers, prices, offer prices, PDF availability, and order per book via WhatsApp: 7736723639." />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Premium Academy Masthead -->
+  <header class="hero-header">
+    <div class="hero-header__glow" aria-hidden="true"></div>
+    <div class="hero-header__pattern" aria-hidden="true"></div>
+    <div class="hero-header__gold-line" aria-hidden="true"></div>
+
+    <div class="container hero-top-row">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-switch__btn active" data-lang="ml">മലയാളം</button>
+        <button type="button" class="lang-switch__btn" data-lang="en">English</button>
+      </div>
+    </div>
+
+    <div class="container hero-header__inner">
+      <div class="brand-lockup">
+        <div class="brand-emblem">
+          <img src="logo.jpg" alt="Sayyid Hasani Academy Logo" />
+        </div>
+        <div class="brand-text">
+          <h1 class="academy-heading">Sayyid Hasani Academy</h1>
+          <p class="academy-subheading">Darul Uloom, Oachira</p>
+          <div class="academy-contact-row">
+            <a href="tel:+917736723639" class="contact-pill contact-pill--phone" aria-label="Phone 7736723639">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span class="contact-number">7736723639</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Release Highlights -->
+      <div class="hero-highlights">
+        <button type="button" class="highlight-card highlight-card--new" data-quick-filter="new">
+          <div class="highlight-card__info">
+            <span class="highlight-card__badge" data-i18n="newBadge">പുതിയത്</span>
+            <strong class="highlight-card__title" data-i18n="newCardTitle">പുതിയ ഇറങ്ങിയ പുസ്തകങ്ങൾ</strong>
+            <span class="highlight-card__book-name hidden" id="hero-title-new"></span>
+            <span class="highlight-card__meta"><span id="count-new-hero">0</span> <span data-i18n="booksWord">പുസ്തകങ്ങൾ</span> →</span>
+          </div>
+          <div class="highlight-card__thumbs" id="hero-thumbs-new" aria-hidden="true"></div>
+        </button>
+        <button type="button" class="highlight-card highlight-card--upcoming" data-quick-filter="upcoming">
+          <div class="highlight-card__info">
+            <span class="highlight-card__badge" data-i18n="upcomingBadge">ഉടൻ ഇറങ്ങും</span>
+            <strong class="highlight-card__title" data-i18n="upcomingCardTitle">ഇറങ്ങാൻ പോകുന്ന പുസ്തകങ്ങൾ</strong>
+            <span class="highlight-card__book-name hidden" id="hero-title-upcoming"></span>
+            <span class="highlight-card__meta"><span id="count-upcoming-hero">0</span> <span data-i18n="booksWord">പുസ്തകങ്ങൾ</span> →</span>
+          </div>
+          <div class="highlight-card__thumbs" id="hero-thumbs-upcoming" aria-hidden="true"></div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Catalog Workspace -->
+  <main class="container main-content">
+    <!-- 12 Categories Showcase -->
+    <section class="categories-showcase" id="categories-section" aria-labelledby="categories-heading">
+      <div class="section-heading-row">
+        <div>
+          <span class="section-eyebrow" data-i18n="categoriesEyebrow">അക്കാദമി പുസ്തക ശേഖരം</span>
+          <h2 class="section-title" id="categories-heading" data-i18n="categoriesTitle">വിഭാഗങ്ങൾ തിരഞ്ഞെടുക്കുക</h2>
+        </div>
+      </div>
+      <div class="categories-grid" id="categories-grid"></div>
+    </section>
+
+    <!-- Filter & Search Controls -->
+    <section class="controls-panel" id="catalog-section" aria-label="Book Filters">
+      <div class="filter-tabs" role="tablist" aria-label="Book Status Filters">
+        <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
+          <span data-i18n="filterAll">എല്ലാ വിഭാഗങ്ങളും</span>
+          <span class="filter-tab__count" id="count-all">0</span>
+        </button>
+        <button type="button" class="filter-tab" data-filter="new" role="tab" aria-selected="false">
+          <span data-i18n="filterNew">പുതിയ ഇറങ്ങിയവ</span>
+          <span class="filter-tab__count" id="count-new">0</span>
+        </button>
+        <button type="button" class="filter-tab" data-filter="upcoming" role="tab" aria-selected="false">
+          <span data-i18n="filterUpcoming">ഇറങ്ങാൻ പോകുന്നവ</span>
+          <span class="filter-tab__count" id="count-upcoming">0</span>
+        </button>
+        <button type="button" class="filter-tab" data-filter="pdf" role="tab" aria-selected="false">
+          <span data-i18n="filterPdf">PDF ലഭ്യമായവ</span>
+          <span class="filter-tab__count" id="count-pdf">0</span>
+        </button>
+        <button type="button" class="filter-tab" data-filter="print-only" role="tab" aria-selected="false">
+          <span data-i18n="filterPrintOnly">പ്രിന്റ് മാത്രം (PDF ഇല്ല)</span>
+          <span class="filter-tab__count" id="count-print-only">0</span>
+        </button>
+      </div>
+
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.35-4.35" />
+        </svg>
+        <input type="search" id="search-input" data-i18n-placeholder="searchPlaceholder" placeholder="പുസ്തകത്തിന്റെ പേര്, രചയിതാവ് തിരയുക..." aria-label="Search books" />
+      </div>
+    </section>
+
+    <!-- Category Boxes / Filtered Results -->
+    <section aria-live="polite">
+      <div id="catalog-boxes" class="catalog-boxes"></div>
+      <div class="empty-state hidden" id="empty-state">
+        <p data-i18n="emptyMsg">തിരഞ്ഞെടുത്ത വിഭാഗത്തിൽ പുസ്തകങ്ങളൊന്നും കണ്ടെത്തിയില്ല.</p>
+        <button type="button" class="btn-secondary" id="reset-filters-btn" data-i18n="resetFilters">എല്ലാ വിഭാഗങ്ങളും കാണിക്കുക</button>
+      </div>
+    </section>
+
+    <!-- Booking Guide Placed Cleanly at the End -->
+    <section class="booking-guide" aria-labelledby="booking-guide-title">
+      <div class="booking-guide__inner">
+        <div class="booking-guide__head">
+          <span class="section-eyebrow" data-i18n="orderGuideEyebrow">സഹായം</span>
+          <h2 class="booking-guide__title" id="booking-guide-title" data-i18n="orderGuideTitle">ബുക്കിംഗ് രീതി</h2>
+        </div>
+        <p class="booking-guide__desc" data-i18n="orderGuideDesc">ആവശ്യമുള്ള പുസ്തകം തിരഞ്ഞെടുത്ത് മുൻ-പിൻ കവർ പേജുകൾ പരിശോധിക്കുക. PDF വേണോ വേണ്ടയോ എന്ന് തിരഞ്ഞെടുത്ത് ആ പുസ്തകത്തിലെ വാട്സ്ആപ്പ് ബട്ടണിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ പുസ്തകത്തിന്റെ പേരും വിവരങ്ങളും 7736723639 എന്ന നമ്പറിലേക്ക് സ്വയം മെസ്സേജായി വരും.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <h2>Sayyid Hasani Academy</h2>
+        <p>Darul Uloom, Oachira</p>
+        <p class="site-footer__phone">
+          <span data-i18n="footerContact">ബന്ധപ്പെടാനുള്ള നമ്പർ:</span>
+          <a href="tel:+917736723639">7736723639</a>
+        </p>
+      </div>
+      <div class="site-footer__actions">
+        <button type="button" class="btn-admin-subtle" id="open-admin-btn">
+          <span aria-hidden="true">🔒</span>
+          <span data-i18n="adminTriggerBtn">Admin</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Book Detail & Dual Cover Inspection Modal -->
+  <div class="modal-backdrop hidden" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="modal-book-title">
+    <div class="modal-dialog modal-dialog--wide">
+      <button type="button" class="modal-close" id="close-book-modal" aria-label="Close">✕</button>
+      <div id="book-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Floating Admin Quick Bar (Visible ONLY when Admin is unlocked) -->
+  <div id="floating-admin-bar" class="floating-admin-bar hidden">
+    <button type="button" class="btn-primary btn-compact" id="floating-open-admin-btn">
+      <span>⚙️</span>
+      <span data-i18n="floatingAdminBtn">അഡ്മിൻ പാനൽ</span>
+    </button>
+    <button type="button" class="btn-secondary btn-compact" id="floating-lock-admin-btn" data-i18n="lockAdminBtn">ലോഗൗട്ട്</button>
+  </div>
+
+  <!-- Manage Books Modal (PIN Protected Admin Only) -->
+  <div class="modal-backdrop hidden" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="modal-dialog modal-dialog--wide">
+      <button type="button" class="modal-close" id="close-admin-modal" aria-label="Close">✕</button>
+
+      <!-- Admin PIN Lock Screen -->
+      <div id="admin-lock-screen" class="admin-lock-card">
+        <div class="admin-lock-card__icon" aria-hidden="true">🔒</div>
+        <h2 data-i18n="adminLockTitle">അഡ്മിൻ ലോഗിൻ</h2>
+        <p data-i18n="adminLockSub">പുസ്തകങ്ങൾ ചേർക്കാനും എഡിറ്റ് ചെയ്യാനും അഡ്മിൻ PIN നൽകുക.</p>
+        <form id="admin-pin-form" class="admin-lock-form">
+          <input type="password" id="admin-pin-input" inputmode="numeric" autocomplete="off" required placeholder="PIN" aria-label="Admin PIN" />
+          <button type="submit" class="btn-primary" data-i18n="adminUnlockBtn">തുറക്കുക</button>
+        </form>
+        <p id="admin-pin-error" class="admin-pin-error hidden" data-i18n="adminPinError">PIN തെറ്റാണ്. വീണ്ടും ശ്രമിക്കുക.</p>
+      </div>
+
+      <div class="admin-panel hidden" id="admin-panel-content">
+        <div class="admin-panel__head">
+          <div>
+            <h2 id="admin-modal-title" data-i18n="adminTitle">പുസ്തക ശേഖരം നിയന്ത്രിക്കുക</h2>
+            <p class="admin-panel__sub" data-i18n="adminSub">12 വിഭാഗങ്ങളിലേക്കും പുതിയ പുസ്തകങ്ങൾ ചേർക്കാനും വില, ഓഫർ വില, PDF ലഭ്യത, കവർ ചിത്രങ്ങൾ എന്നിവ മാറ്റാനും ഇവിടെ സൗകര്യമുണ്ട്.</p>
+          </div>
+          <div class="admin-panel__head-actions">
+            <button type="button" class="btn-secondary" id="export-data-btn" data-i18n="exportBtn">books-data.js ഡൗൺലോഡ് ചെയ്യുക</button>
+            <button type="button" class="btn-danger-outline" id="reset-catalog-btn" data-i18n="resetCatalogBtn">ഡിഫോൾട്ട് ആക്കുക</button>
+            <button type="button" class="btn-secondary" id="lock-admin-btn" data-i18n="lockAdminBtn">ലോഗൗട്ട്</button>
+          </div>
+        </div>
+
+        <div id="admin-toast" class="admin-toast hidden" role="status"></div>
+
+        <form id="book-form" class="admin-form">
+          <input type="hidden" id="form-book-id" />
+          <div class="admin-form__grid">
+            <label class="form-field">
+              <span data-i18n="labelCategory">കാറ്റഗറി / Category *</span>
+              <select id="form-category" required></select>
+            </label>
+            <label class="form-field">
+              <span data-i18n="labelStatus">പുസ്തകത്തിന്റെ വിഭാഗം (Status) *</span>
+              <select id="form-status" required>
+                <option value="" data-i18n="selectPlaceholder">-- തിരഞ്ഞെടുക്കുക --</option>
+                <option value="new" data-i18n="optNew">പുതിയ ഇറങ്ങിയ പുസ്തകം</option>
+                <option value="upcoming" data-i18n="optUpcoming">ഇറങ്ങാൻ പോകുന്ന പുസ്തകം</option>
+                <option value="catalog" data-i18n="optCatalog">സാധാരണ പുസ്തകം</option>
+              </select>
+            </label>
+            <div class="form-field">
+              <label for="form-title-ml" data-i18n="labelTitleMl">പുസ്തകത്തിന്റെ പേര് (മലയാളം) *</label>
+              <input type="text" id="form-title-ml" list="title-ml-suggestions" required placeholder="ഉദാ: തഫ്സീറുൽ ഹസനി" autocomplete="off" />
+              <div id="title-ml-chips" class="suggest-chips hidden"></div>
+            </div>
+            <div class="form-field">
+              <label for="form-title-en" data-i18n="labelTitleEn">Book Title (English)</label>
+              <input type="text" id="form-title-en" list="title-en-suggestions" placeholder="e.g. Tafsir al-Hasani" autocomplete="off" />
+              <div id="title-en-chips" class="suggest-chips hidden"></div>
+            </div>
+            <div class="form-field">
+              <label for="form-author-ml" data-i18n="labelAuthorMl">രചയിതാവ് (മലയാളം)</label>
+              <input type="text" id="form-author-ml" list="author-ml-suggestions" placeholder="ഉദാ: സയ്യിദ് ഹസനി അക്കാദമി" autocomplete="off" />
+              <div id="author-ml-chips" class="suggest-chips"></div>
+            </div>
+            <div class="form-field">
+              <label for="form-author-en" data-i18n="labelAuthorEn">Author (English)</label>
+              <input type="text" id="form-author-en" list="author-en-suggestions" placeholder="e.g. Sayyid Hasani Academy" autocomplete="off" />
+              <div id="author-en-chips" class="suggest-chips"></div>
+            </div>
+            <label class="form-field">
+              <span data-i18n="labelReleaseNote">പ്രകാശന കുറിപ്പ് (Optional)</span>
+              <input type="text" id="form-release-note" placeholder="ഉദാ: പുതിയ പതിപ്പ് / ഉടൻ പ്രകാശനം" />
+            </label>
+            <label class="form-field">
+              <span data-i18n="labelPrice">വില / Price (₹ — ഫ്രീ ബുക്കിന് 0) *</span>
+              <input type="number" id="form-price" min="0" required placeholder="350" />
+            </label>
+            <label class="form-field">
+              <span data-i18n="labelOfferPrice">ഓഫർ വില / Offer Price (₹ - Optional)</span>
+              <input type="number" id="form-offer-price" min="1" placeholder="ഒഴിച്ചിട്ടാൽ ഓഫർ വില കാണിക്കില്ല" />
+            </label>
+            <label class="form-field form-field--checkbox">
+              <input type="checkbox" id="form-has-pdf" checked />
+              <span data-i18n="labelHasPdf">ഈ പുസ്തകത്തിന് PDF ലഭ്യമാണ് (PDF Available)</span>
+            </label>
+            <label class="form-field" id="pdf-price-field">
+              <span data-i18n="labelPdfPrice">PDF വില / PDF Price (₹ - Optional)</span>
+              <input type="number" id="form-pdf-price" min="0" placeholder="120" />
+            </label>
+            <label class="form-field">
+              <span data-i18n="labelFrontCover">മുൻ കവർ ചിത്രം (Upload / URL)</span>
+              <input type="text" id="form-front-url" placeholder="covers/book-1-front.svg അല്ലെങ്കിൽ URL" />
+              <input type="file" id="form-front-file" accept="image/*" class="file-input" />
+            </label>
+            <label class="form-field">
+              <span data-i18n="labelBackCover">പിൻ കവർ ചിത്രം (Upload / URL)</span>
+              <input type="text" id="form-back-url" placeholder="covers/book-1-back.svg അല്ലെങ്കിൽ URL" />
+              <input type="file" id="form-back-file" accept="image/*" class="file-input" />
+            </label>
+          </div>
+          <label class="form-field">
+            <span data-i18n="labelDesc">വിവരണം (Description)</span>
+            <textarea id="form-desc-ml" rows="2" placeholder="പുസ്തകത്തെക്കുറിച്ചുള്ള ചെറിയ വിവരണം..."></textarea>
+          </label>
+          <div class="admin-form__actions">
+            <button type="submit" class="btn-primary" id="save-book-btn" data-i18n="saveBookBtn">പുസ്തകം സേവ് ചെയ്യുക</button>
+            <button type="button" class="btn-secondary hidden" id="cancel-edit-btn" data-i18n="cancelEditBtn">റദ്ദാക്കുക</button>
+          </div>
+        </form>
+
+        <datalist id="title-ml-suggestions"></datalist>
+        <datalist id="title-en-suggestions"></datalist>
+        <datalist id="author-ml-suggestions"></datalist>
+        <datalist id="author-en-suggestions"></datalist>
+
+        <div class="admin-list-wrap">
+          <h3 data-i18n="existingBooksTitle">നിലവിലുള്ള പുസ്തകങ്ങൾ</h3>
+          <div id="admin-books-list" class="admin-books-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="books-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

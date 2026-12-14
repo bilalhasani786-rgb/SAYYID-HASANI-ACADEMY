@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" fill="#1E2B3A"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#DFBD69" stroke-width="2" rx="4"/>
+  <rect x="28" y="28" width="344" height="504" fill="none" stroke="#DFBD69" stroke-width="0.7" stroke-opacity="0.6"/>
+  <circle cx="200" cy="115" r="38" fill="#2B3D52" stroke="#DFBD69" stroke-width="1.5"/>
+  <text x="200" y="121" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#F9E8B2" font-weight="bold">HAJJ</text>
+  <text x="200" y="192" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="2.8" fill="#DFBD69">HAJJ &amp; UMRAH GUIDE</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#FAF7F2" font-weight="bold">ഹജ്ജ്-ഉംറ വഴികാട്ടി</text>
+  <text x="200" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#F9E8B2">കർമ്മങ്ങളും പ്രാർത്ഥനകളും</text>
+  <line x1="115" y1="305" x2="285" y2="305" stroke="#DFBD69" stroke-width="1"/>
+  <text x="200" y="335" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#D5E0EC">Complete Hajj &amp; Umrah Companion</text>
+  <rect x="135" y="405" width="130" height="26" rx="13" fill="#2B3D52" stroke="#DFBD69" stroke-width="1"/>
+  <text x="200" y="422" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#F9E8B2" font-weight="bold">FRONT COVER</text>
+  <text x="200" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FAF7F2" font-weight="bold">SAYYID HASANI ACADEMY</text>
+  <text x="200" y="498" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#DFBD69">Darul Uloom, Oachira</text>
+</svg>

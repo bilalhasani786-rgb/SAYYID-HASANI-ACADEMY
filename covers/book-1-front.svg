@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D3B31"/>
+      <stop offset="100%" stop-color="#07221C"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5C56B"/>
+      <stop offset="100%" stop-color="#B08427"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg1)"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="url(#gold1)" stroke-width="2" rx="4"/>
+  <rect x="26" y="26" width="348" height="508" fill="none" stroke="url(#gold1)" stroke-width="0.7" stroke-opacity="0.6" rx="2"/>
+  <path d="M200 72 L246 118 L200 164 L154 118 Z" fill="none" stroke="url(#gold1)" stroke-width="1.5"/>
+  <circle cx="200" cy="118" r="24" fill="#134E42" stroke="url(#gold1)" stroke-width="1.5"/>
+  <text x="200" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#E5C56B" font-weight="bold">SHA</text>
+  <text x="200" y="205" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="3" fill="#C9A84C">QUR'ANIC STUDIES</text>
+  <text x="200" y="255" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#FAF7F2" font-weight="bold">തഫ്സീറുൽ ഹസനി</text>
+  <text x="200" y="288" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#E5C56B">Tafsir al-Hasani</text>
+  <line x1="120" y1="312" x2="280" y2="312" stroke="url(#gold1)" stroke-width="1"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#D4DDD9">ഖുർആൻ വ്യാഖ്യാന സംഗ്രഹം</text>
+  <text x="200" y="362" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#9BB3AB">Concise Qur'anic Exegesis</text>
+  <rect x="135" y="405" width="130" height="26" rx="13" fill="#165E4F" stroke="#C59B38" stroke-width="1"/>
+  <text x="200" y="422" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#F3E5AB" font-weight="bold">FRONT COVER</text>
+  <text x="200" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FAF7F2" font-weight="bold">SAYYID HASANI ACADEMY</text>
+  <text x="200" y="498" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#C9A84C">Darul Uloom, Oachira</text>
+</svg>

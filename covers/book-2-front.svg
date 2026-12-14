@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" fill="#5B1924"/>
+  <rect x="18" y="18" width="364" height="524" fill="none" stroke="#E2B95F" stroke-width="2" rx="4"/>
+  <rect x="28" y="28" width="344" height="504" fill="none" stroke="#E2B95F" stroke-width="0.7" stroke-opacity="0.6"/>
+  <circle cx="200" cy="115" r="38" fill="#732230" stroke="#E2B95F" stroke-width="1.5"/>
+  <text x="200" y="121" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#FCE9B4" font-weight="bold">FIQH</text>
+  <text x="200" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="3" fill="#E2B95F">ISLAMIC JURISPRUDENCE</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#FFFDF8" font-weight="bold">ഉസൂലുൽ ഫിഖ്ഹ്</text>
+  <text x="200" y="282" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#FCE9B4">പ്രവേശിക</text>
+  <line x1="115" y1="308" x2="285" y2="308" stroke="#E2B95F" stroke-width="1"/>
+  <text x="200" y="338" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#F0D9DC">Introduction to Usul al-Fiqh</text>
+  <text x="200" y="366" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#E2B95F">Usthad Abdurahman Saqafi Oachira</text>
+  <rect x="135" y="405" width="130" height="26" rx="13" fill="#732230" stroke="#E2B95F" stroke-width="1"/>
+  <text x="200" y="422" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FCE9B4" font-weight="bold">FRONT COVER</text>
+  <text x="200" y="478" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FFFDF8" font-weight="bold">SAYYID HASANI ACADEMY</text>
+  <text x="200" y="498" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#E2B95F">Darul Uloom, Oachira</text>
+</svg>
