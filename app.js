@@ -23,8 +23,8 @@
       filterAll: "എല്ലാ വിഭാഗങ്ങളും",
       filterNew: "പുതിയ രചനകൾ",
       filterUpcoming: "ഉടൻ പ്രസിദ്ധീകരിക്കപ്പെടുന്നു",
-      filterPdf: "PDF ലഭ്യമായവ",
-      filterPrintOnly: "പ്രിന്റ് മാത്രം",
+      filterPdf: "ഇ-ബുക്ക് (PDF)",
+      filterPrint: "പ്രിന്റ് ലഭ്യമായവ",
       searchPlaceholder: "പുസ്തകത്തിന്റെ പേര്, രചയിതാവ് തിരയുക...",
       orderGuideEyebrow: "സഹായം",
       orderGuideTitle: "ബുക്കിംഗ് രീതി",
@@ -111,8 +111,8 @@
       filterAll: "All Categories",
       filterNew: "New Writings",
       filterUpcoming: "Publishing Soon",
-      filterPdf: "PDF Available",
-      filterPrintOnly: "Print Only",
+      filterPdf: "E-Book (PDF)",
+      filterPrint: "Print Available",
       searchPlaceholder: "Search by book title or author...",
       orderGuideEyebrow: "Guide",
       orderGuideTitle: "How to Order",
@@ -637,14 +637,14 @@
       new: newBooks.length,
       upcoming: upcomingBooks.length,
       pdf: state.books.filter((b) => b.hasPdf).length,
-      printOnly: state.books.filter((b) => !b.hasPdf).length
+      printAvailable: state.books.filter((b) => b.hasPrint !== false).length
     };
 
     document.getElementById("count-all").textContent = counts.all;
     document.getElementById("count-new").textContent = counts.new;
     document.getElementById("count-upcoming").textContent = counts.upcoming;
     document.getElementById("count-pdf").textContent = counts.pdf;
-    document.getElementById("count-print-only").textContent = counts.printOnly;
+    document.getElementById("count-print").textContent = counts.printAvailable;
     document.getElementById("count-new-hero").textContent = counts.new;
     document.getElementById("count-upcoming-hero").textContent = counts.upcoming;
 
@@ -676,7 +676,7 @@
     if (state.filter === "new" && book.status !== "new") return false;
     if (state.filter === "upcoming" && book.status !== "upcoming") return false;
     if (state.filter === "pdf" && !book.hasPdf) return false;
-    if (state.filter === "print-only" && book.hasPdf) return false;
+    if (state.filter === "print" && book.hasPrint === false) return false;
 
     if (q) {
       const cat = getCategoryObj(book.categoryId);
