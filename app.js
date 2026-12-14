@@ -24,7 +24,7 @@
       filterNew: "പുതിയ രചനകൾ",
       filterUpcoming: "ഉടൻ പ്രസിദ്ധീകരിക്കപ്പെടുന്നു",
       filterPdf: "PDF ലഭ്യമായവ",
-      filterPrintOnly: "പ്രിന്റ് മാത്രം (PDF ഇല്ല)",
+      filterPrintOnly: "പ്രിന്റ് മാത്രം",
       searchPlaceholder: "പുസ്തകത്തിന്റെ പേര്, രചയിതാവ് തിരയുക...",
       orderGuideEyebrow: "സഹായം",
       orderGuideTitle: "ബുക്കിംഗ് രീതി",
@@ -112,7 +112,7 @@
       filterNew: "New Writings",
       filterUpcoming: "Publishing Soon",
       filterPdf: "PDF Available",
-      filterPrintOnly: "Print Only (No PDF)",
+      filterPrintOnly: "Print Only",
       searchPlaceholder: "Search by book title or author...",
       orderGuideEyebrow: "Guide",
       orderGuideTitle: "How to Order",
@@ -564,13 +564,15 @@
     }
 
     if (list.length === 0) {
-      el.innerHTML = `<span class="hero-thumb-empty"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>`;
+      el.innerHTML = "";
+      el.classList.add("hidden");
       if (titleEl) {
         titleEl.textContent = "";
         titleEl.classList.add("hidden");
       }
       return;
     }
+    el.classList.remove("hidden");
 
     const slidesHtml = list.map((book, idx) => {
       const src = book.frontCover || createFallbackCover(getBookTitle(book), "front");
