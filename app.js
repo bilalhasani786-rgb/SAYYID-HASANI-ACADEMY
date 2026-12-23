@@ -825,6 +825,9 @@
     return {
       title: `${title} — ${CONFIG.name}`,
       text: lines.join("\n"),
+      // navigator.share already sends `url` separately, so use this
+      // version there — otherwise WhatsApp shows the link twice.
+      textNoUrl: url ? lines.slice(0, -1).join("\n") : lines.join("\n"),
       url
     };
   }
@@ -857,7 +860,7 @@
         if (coverFile && (!navigator.canShare || navigator.canShare({ files: [coverFile] }))) {
           await navigator.share({
             title: payload.title,
-            text: payload.text,
+            text: payload.textNoUrl,
             files: [coverFile],
             ...(payload.url ? { url: payload.url } : {})
           });
@@ -870,7 +873,7 @@
       try {
         await navigator.share({
           title: payload.title,
-          text: payload.text,
+          text: payload.textNoUrl,
           ...(payload.url ? { url: payload.url } : {})
         });
         return;
