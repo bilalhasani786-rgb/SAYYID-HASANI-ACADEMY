@@ -784,7 +784,10 @@
 
   function getBookShareUrl(book) {
     if (window.location.protocol === "http:" || window.location.protocol === "https:") {
-      return `${window.location.origin}${window.location.pathname}?book=${encodeURIComponent(book.id)}`;
+      // Per-book share page: it carries this book's title and front-cover
+      // as Open Graph tags, so Facebook / WhatsApp previews show the book
+      // cover instead of the site logo. Humans are redirected to the book.
+      return `${window.location.origin}/book/${encodeURIComponent(book.id)}.html`;
     }
     return "";
   }
