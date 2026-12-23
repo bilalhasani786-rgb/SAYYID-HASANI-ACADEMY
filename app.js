@@ -789,6 +789,23 @@
     return "";
   }
 
+  async function getBookCoverFile(book) {
+    // Front covers are JPEG data URIs in books-data.js. Convert one to a
+    // real File so the system share sheet can attach the cover image.
+    // SVG / fallback covers are skipped: they cannot be shared as a photo.
+    try {
+      const src = book.frontCover || "";
+      if (!src.startsWith("data:image/jpeg;base64,")) return null;
+      const res = await fetch(src);
+      const blob = await res.blob();
+      if (!blob || blob.size === 0) return null;
+      const safeTitle = (getBookTitle(book) || "book").replace(/[^\w\-]+/g, "_").slice(0, 60) || "book";
+      return new File([blob], `${safeTitle}.jpg`, { type: "image/jpeg" });
+    } catch (e) {
+      return null;
+    }
+  }
+
   function buildSharePayload(book) {
     const title = getBookTitle(book);
     const priceText = isFreeBook(book)
@@ -833,6 +850,23 @@
   async function shareBook(book) {
     const payload = buildSharePayload(book);
     if (navigator.share) {
+      // First try sharing the actual front-cover image as a file, so the
+      // recipient sees the book cover in WhatsApp instead of a link preview.
+      try {
+        const coverFile = await getBookCoverFile(book);
+        if (coverFile && (!navigator.canShare || navigator.canShare({ files: [coverFile] }))) {
+          await navigator.share({
+            title: payload.title,
+            text: payload.text,
+            files: [coverFile],
+            ...(payload.url ? { url: payload.url } : {})
+          });
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        // Fall through to the plain link share below.
+      }
       try {
         await navigator.share({
           title: payload.title,
