@@ -23,12 +23,12 @@
       filterAll: "എല്ലാ വിഭാഗങ്ങളും",
       filterNew: "പുതിയ രചനകൾ",
       filterUpcoming: "ഉടൻ പ്രസിദ്ധീകരിക്കപ്പെടുന്നു",
-      filterPdf: "ഇ-ബുക്ക് (PDF)",
+      filterPdf: "E-Book",
       filterPrint: "പ്രിന്റ് ലഭ്യമായവ",
       searchPlaceholder: "പുസ്തകത്തിന്റെ പേര്, രചയിതാവ് തിരയുക...",
       orderGuideEyebrow: "സഹായം",
       orderGuideTitle: "ബുക്കിംഗ് രീതി",
-      orderGuideDesc: "ആവശ്യമുള്ള പുസ്തകം തിരഞ്ഞെടുത്ത് മുൻ-പിൻ കവർ പേജുകൾ പരിശോധിക്കുക. PDF വേണോ വേണ്ടയോ എന്ന് തിരഞ്ഞെടുത്ത് ആ പുസ്തകത്തിലെ വാട്സ്ആപ്പ് ബട്ടണിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ പുസ്തകത്തിന്റെ പേരും വിവരങ്ങളും 7736723639 എന്ന നമ്പറിലേക്ക് സ്വയം മെസ്സേജായി വരും.",
+      orderGuideDesc: "ആവശ്യമുള്ള പുസ്തകം തിരഞ്ഞെടുത്ത് മുൻ-പിൻ കവർ പേജുകൾ പരിശോധിക്കുക. E-Book വേണോ വേണ്ടയോ എന്ന് തിരഞ്ഞെടുത്ത് ആ പുസ്തകത്തിലെ വാട്സ്ആപ്പ് ബട്ടണിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ പുസ്തകത്തിന്റെ പേരും വിവരങ്ങളും 7736723639 എന്ന നമ്പറിലേക്ക് സ്വയം മെസ്സേജായി വരും.",
       emptyMsg: "തിരഞ്ഞെടുത്ത വിഭാഗത്തിൽ പുസ്തകങ്ങളൊന്നും കണ്ടെത്തിയില്ല.",
       resetFilters: "എല്ലാ വിഭാഗങ്ങളും കാണിക്കുക",
       footerContact: "ബന്ധപ്പെടാനുള്ള നമ്പർ:",
@@ -53,11 +53,11 @@
       freeBadge: "സൗജന്യം (Free)",
       offText: "ഓഫർ",
       pdfAvailable: "E-Book",
-      pdfNotAvailable: "PDF ലഭ്യമല്ല",
+      pdfNotAvailable: "E-Book ലഭ്യമല്ല",
       pdfOnlyNotice: "അച്ചടിച്ച പുസ്തകം (Print) മാത്രം ലഭ്യമാണ്.",
       optPrint: "പുസ്തകം മാത്രം",
-      optPdf: "PDF മാത്രം",
-      optBoth: "പുസ്തകം + PDF",
+      optPdf: "E-Book മാത്രം",
+      optBoth: "പുസ്തകം + E-Book",
       orderWa: "വാട്സ്ആപ്പിൽ ബുക്ക് ചെയ്യുക",
       prebookWa: "പ്രീ-ബുക്ക് ചെയ്യുക",
       shareLabel: "ഷെയർ",
@@ -71,7 +71,7 @@
       categoryEmptyText: "ഈ വിഭാഗത്തിൽ ഉടൻ പുസ്തകങ്ങൾ പ്രസിദ്ധീകരിക്കുന്നതാണ്.",
       addBookInThisCat: "＋ ഈ വിഭാഗത്തിൽ പുസ്തകം ചേർക്കുക",
       adminTitle: "പുസ്തക ശേഖരം നിയന്ത്രിക്കുക",
-      adminSub: "12 വിഭാഗങ്ങളിലേക്കും പുതിയ പുസ്തകങ്ങൾ ചേർക്കാനും വില, ഓഫർ വില, PDF ലഭ്യത, കവർ ചിത്രങ്ങൾ എന്നിവ മാറ്റാനും ഇവിടെ സൗകര്യമുണ്ട്.",
+      adminSub: "12 വിഭാഗങ്ങളിലേക്കും പുതിയ പുസ്തകങ്ങൾ ചേർക്കാനും വില, ഓഫർ വില, E-Book ലഭ്യത, കവർ ചിത്രങ്ങൾ എന്നിവ മാറ്റാനും ഇവിടെ സൗകര്യമുണ്ട്.",
       exportBtn: "books-data.js ഡൗൺലോഡ് ചെയ്യുക",
       resetCatalogBtn: "ഡിഫോൾട്ട് ആക്കുക",
       labelCategory: "കാറ്റഗറി / Category *",
@@ -87,8 +87,8 @@
       labelReleaseNote: "പ്രകാശന കുറിപ്പ് (Optional)",
       labelPrice: "വില / Price (₹ — ഫ്രീ ബുക്കിന് 0) *",
       labelOfferPrice: "ഓഫർ വില / Offer Price (₹ - Optional)",
-      labelHasPdf: "ഈ പുസ്തകത്തിന് PDF ലഭ്യമാണ് (PDF Available)",
-      labelPdfPrice: "PDF വില / PDF Price (₹ - Optional)",
+      labelHasPdf: "ഈ പുസ്തകത്തിന് E-Book ലഭ്യമാണ് (E-Book Available)",
+      labelPdfPrice: "E-Book വില / E-Book Price (₹ - Optional)",
       labelFrontCover: "മുൻ കവർ ചിത്രം (Upload / URL)",
       labelBackCover: "പിൻ കവർ ചിത്രം (Upload / URL)",
       labelDesc: "വിവരണം (Description)",
@@ -111,12 +111,12 @@
       filterAll: "All Categories",
       filterNew: "New Writings",
       filterUpcoming: "Publishing Soon",
-      filterPdf: "E-Book (PDF)",
+      filterPdf: "E-Book",
       filterPrint: "Print Available",
       searchPlaceholder: "Search by book title or author...",
       orderGuideEyebrow: "Guide",
       orderGuideTitle: "How to Order",
-      orderGuideDesc: "Select a book, inspect its front & back covers, choose your PDF option, and click that book's WhatsApp button—its title and details auto-fill to 7736723639.",
+      orderGuideDesc: "Select a book, inspect its front & back covers, choose your E-Book option, and click that book's WhatsApp button—its title and details auto-fill to 7736723639.",
       emptyMsg: "No books found matching your selected filter.",
       resetFilters: "Show All Categories",
       footerContact: "Contact Number:",
@@ -141,11 +141,11 @@
       freeBadge: "Free Edition",
       offText: "OFF",
       pdfAvailable: "E-Book",
-      pdfNotAvailable: "No PDF Available",
+      pdfNotAvailable: "No E-Book Available",
       pdfOnlyNotice: "Available in Print edition only.",
       optPrint: "Print Only",
-      optPdf: "PDF Only",
-      optBoth: "Print + PDF",
+      optPdf: "E-Book Only",
+      optBoth: "Print + E-Book",
       orderWa: "Book on WhatsApp",
       prebookWa: "Pre-book on WhatsApp",
       shareLabel: "Share",
@@ -159,7 +159,7 @@
       categoryEmptyText: "New publications arriving soon in this category.",
       addBookInThisCat: "＋ Add a book to this category",
       adminTitle: "Manage Book Catalog",
-      adminSub: "Add books across all 12 categories or update prices, offer prices, PDF availability, and front/back cover images.",
+      adminSub: "Add books across all 12 categories or update prices, offer prices, E-Book availability, and front/back cover images.",
       exportBtn: "Download books-data.js",
       resetCatalogBtn: "Reset Defaults",
       labelCategory: "Category *",
@@ -175,8 +175,8 @@
       labelReleaseNote: "Release Note (Optional)",
       labelPrice: "Price (₹ — Enter 0 for Free) *",
       labelOfferPrice: "Offer Price (₹ - Optional)",
-      labelHasPdf: "PDF edition is available for this book",
-      labelPdfPrice: "PDF Price (₹ - Optional)",
+      labelHasPdf: "E-Book edition is available for this book",
+      labelPdfPrice: "E-Book Price (₹ - Optional)",
       labelFrontCover: "Front Cover Image (Upload / URL)",
       labelBackCover: "Back Cover Image (Upload / URL)",
       labelDesc: "Description",
@@ -419,13 +419,13 @@
     const format = getSelectedFormat(book);
     const title = getBookTitle(book);
 
-    let formatText = "Print Book Only (No PDF)";
+    let formatText = "Print Book Only (No E-Book)";
     if (!book.hasPdf) {
-      formatText = "Print Book Only (PDF Not Available for this book)";
+      formatText = "Print Book Only (E-Book Not Available for this book)";
     } else if (format === "pdf") {
-      formatText = "PDF Edition Only";
+      formatText = "E-Book Edition Only";
     } else if (format === "both") {
-      formatText = "Print Book + PDF Edition";
+      formatText = "Print Book + E-Book Edition";
     }
 
     let priceLine = `Book Price: ₹${book.price}`;
@@ -436,7 +436,7 @@
     }
 
     const pdfPriceLine = !isFreeBook(book) && book.hasPdf && book.pdfPrice && (format === "pdf" || format === "both")
-      ? `\nPDF Price: ₹${book.pdfPrice}`
+      ? `\nE-Book Price: ₹${book.pdfPrice}`
       : "";
 
     const message = [
@@ -725,7 +725,7 @@
     let pdfPriceHtml = "";
     if (book.hasPdf && typeof book.pdfPrice === "number" && book.pdfPrice > 0) {
       const highlight = format === "pdf" || format === "both" ? " • ✓" : "";
-      pdfPriceHtml = `<div class="price-box__pdf-note">PDF: ${CONFIG.currencySymbol}${book.pdfPrice}${highlight}</div>`;
+      pdfPriceHtml = `<div class="price-box__pdf-note">E-Book: ${CONFIG.currencySymbol}${book.pdfPrice}${highlight}</div>`;
     }
 
     return `<div class="price-box">${mainPriceHtml}${pdfPriceHtml}</div>`;
@@ -1118,7 +1118,7 @@
         const priceTxt = isFreeBook(book)
           ? "FREE"
           : `₹${book.price}${hasValidOffer(book) ? ` → Offer ₹${book.offerPrice}` : ""}`;
-        const pdfTxt = book.hasPdf ? "PDF ✓" : "Print Only";
+        const pdfTxt = book.hasPdf ? "E-Book ✓" : "Print Only";
         return `
           <div class="admin-book-row">
             <div class="admin-book-row__info">
