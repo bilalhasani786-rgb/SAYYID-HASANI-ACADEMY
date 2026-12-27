@@ -1431,9 +1431,26 @@
       }
     });
 
-    // Admin Modal Controls
+    // Admin Modal Controls (Discreet Admin-only trigger: 3 taps on secret mark, #admin URL, or Ctrl+Shift+A)
     const adminModal = document.getElementById("admin-modal");
-    document.getElementById("open-admin-btn").addEventListener("click", () => openAdminModalWithCategory());
+    let secretTapCount = 0;
+    let secretTapTimer = null;
+    document.getElementById("open-admin-btn").addEventListener("click", () => {
+      if (state.isAdminUnlocked) {
+        openAdminModalWithCategory();
+        return;
+      }
+      secretTapCount += 1;
+      window.clearTimeout(secretTapTimer);
+      if (secretTapCount >= 3) {
+        secretTapCount = 0;
+        openAdminModalWithCategory();
+      } else {
+        secretTapTimer = window.setTimeout(() => {
+          secretTapCount = 0;
+        }, 1200);
+      }
+    });
     document.getElementById("floating-open-admin-btn").addEventListener("click", () => openAdminModalWithCategory());
     document.getElementById("close-admin-modal").addEventListener("click", () => {
       adminModal.classList.add("hidden");
@@ -1569,8 +1586,13 @@
       renderBooks();
     });
 
-    // Escape closes open modals
+    // Escape closes open modals; Ctrl+Shift+A opens Admin
     document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "a") {
+        e.preventDefault();
+        openAdminModalWithCategory();
+        return;
+      }
       if (e.key === "Escape") {
         if (state.modalBookId) {
           state.modalBookId = null;
@@ -1579,6 +1601,16 @@
         adminModal.classList.add("hidden");
       }
     });
+  }
+
+  function checkAdminUrlTrigger() {
+    try {
+      const hasHash = window.location.hash === "#admin";
+      const hasParam = new URLSearchParams(window.location.search).get("admin") === "1";
+      if (hasHash || hasParam) {
+        openAdminModalWithCategory();
+      }
+    } catch (e) {}
   }
 
   function openSharedBookFromUrl() {
@@ -1603,6 +1635,7 @@
       await saveBooks();
       renderBooks();
       openSharedBookFromUrl();
+      checkAdminUrlTrigger();
       return;
     }
 
@@ -1618,6 +1651,7 @@
       await saveBooks();
     }
     openSharedBookFromUrl();
+    checkAdminUrlTrigger();
   }
 
   init();
